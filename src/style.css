@@ -13,3 +13,9 @@ h1{
 .hari-heading4{
     color: brown;
 }
+.squa{
+    width: 200px;
+    height: 200px;
+    border-radius: 17px;
+    background-color: aquamarine;
+}
